@@ -1,6 +1,6 @@
 # Hi, I'm Alfaaz 👋
 
-AI content creator and builder from India, targeting a global audience.
+AI content creator & builder from India, building for a global audience | Giving away free growth skills — Mythic Puppet, Ricks Clips, Zelva | Faceless shorts, content systems
 
 ## What I build
 
@@ -21,9 +21,10 @@ AI content creator and builder from India, targeting a global audience.
 ## Find me
 
 - Website: https://alfaaz-builds-playbook.pages.dev/
-- Instagram: @veg.gungunn
-- Pinterest: @dellusional7
-- X: @alfaazbuilds
+- Instagram: https://instagram.com/alfaaz.builds
+- Pinterest: https://pinterest.com/saffiraco
+- Pinterest: https://pinterest.com/dellusional7
+- X: https://x.com/alfaazbuilds
 ## Free Claude Skills
 
 - **Ricks Clips Claude Skill Free** — https://github.com/alfaazbuilds/ricks-clips-claude-skill-free
