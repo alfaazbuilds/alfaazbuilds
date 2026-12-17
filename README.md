@@ -13,7 +13,7 @@ AI content creator and builder from India, targeting a global audience.
 
 ## Projects
 
-- **Mythic Puppet Shorts** — [Repo](https://github.com/Fridayuser04/mythic-puppet-shorts) · [▶ Demo video](https://github.com/Fridayuser04/mythic-puppet-shorts/blob/main/demo/brahma-ketaki-demo.mp4) — original AI skill for faceless mythology shadow-puppet shorts
+- **MAYA EFFECTS Claude Skill** — [Repo](https://github.com/Fridayuser04/maya-effects-claude-skill) · [▶ Demo video](https://github.com/Fridayuser04/maya-effects-claude-skill/blob/main/demo/brahma-ketaki-demo.mp4) — original AI skill for faceless mythology shadow-puppet shorts
 - **Liquid Void Game** — ▶ [Live Demo](https://liquid-void.ai.studio) · [Repo](https://github.com/Fridayuser04/liquid-void-game) — absorb, grow and consume a futuristic city as a liquid-glass entity
 - **Alfaaz Links** — https://alfaaz-links.netlify.app — my link hub · [Repo](https://github.com/Fridayuser04/alfaaz-links)
 - **Christmas Gift Wishes 2026** — https://christmasgiftwishes2026.blogspot.com — seasonal wishing page · [Repo](https://github.com/Fridayuser04/christmas-gift-wishes)
