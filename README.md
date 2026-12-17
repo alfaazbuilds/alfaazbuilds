@@ -9,15 +9,14 @@ AI content creator and builder from India, targeting a global audience.
 - 📌 Pinterest growth — quote cards, seasonal Pins, traffic systems
 - 🌐 Websites — link-in-bio and landing pages (Netlify/Blogger)
 - 🤖 AI workflows — generating content and income with AI tools
-- 🕹️ AI Studio apps & games — built with Google AI Studio / Gemini
+- 🕹️ AI Studio games — built with Google AI Studio / Gemini
 
 ## Projects
 
-- **Liquid Void** — ▶ [Live Demo](https://liquid-void.ai.studio) · [Repo](https://github.com/Fridayuser04/liquid-void) — absorb, grow and consume a futuristic city as a liquid-glass entity
-- **Mythic Puppet Shorts** — [Repo](https://github.com/Fridayuser04/mythic-puppet-shorts) — faceless mythology shorts pipeline
+- **Mythic Puppet Shorts** — [Repo](https://github.com/Fridayuser04/mythic-puppet-shorts) · [▶ Demo video](https://github.com/Fridayuser04/mythic-puppet-shorts/blob/main/demo/brahma-ketaki-demo.mp4) — original AI skill for faceless mythology shadow-puppet shorts
+- **Liquid Void Game** — ▶ [Live Demo](https://liquid-void.ai.studio) · [Repo](https://github.com/Fridayuser04/liquid-void-game) — absorb, grow and consume a futuristic city as a liquid-glass entity
 - **Alfaaz Links** — https://alfaaz-links.netlify.app — my link hub · [Repo](https://github.com/Fridayuser04/alfaaz-links)
 - **Christmas Gift Wishes 2026** — https://christmasgiftwishes2026.blogspot.com — seasonal wishing page · [Repo](https://github.com/Fridayuser04/christmas-gift-wishes)
-- More AI Studio builds: Lumi, Glassbound, Everwild, Aura Clock, SkyLoom Airways, AURA, Road to Shimla, VIGIL, VERTEX — see pinned repositories below
 
 ## Find me
 
